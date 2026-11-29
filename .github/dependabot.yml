@@ -18,6 +18,10 @@ updates:
     commit-message:
       prefix: "build"
       include: "scope"
+    # The docs workflow develops this repository's own checkout into the docs
+    # environment, so a compat entry for it there can only reject a new major version.
+    ignore:
+      - dependency-name: "TrackingLoopFilters"
     groups:
       julia-dependencies:
         patterns:
